@@ -10,13 +10,14 @@
 </p>
 
 <p align="center">
+  <a href="https://iclr.cc/Conferences/2027"><img src="https://img.shields.io/badge/ICLR_2027-Accepted-2563A6" alt="Accepted at ICLR 2027"></a>
   <a href="https://arxiv.org/abs/2609.23466"><img src="https://img.shields.io/badge/arXiv-2609.23466-B31B1B?logo=arxiv&amp;logoColor=white" alt="Paper"></a>
   <a href="https://quark-medical.github.io/RPMem/"><img src="https://img.shields.io/badge/Project-Page-146C70" alt="Project page"></a>
   <a href="https://huggingface.co/datasets/PolarSnowLeopard/RPMem-data"><img src="https://img.shields.io/badge/Hugging_Face-Data-FFD21E?logo=huggingface&amp;logoColor=black" alt="Dataset"></a>
   <a href="https://github.com/Quark-Medical/RPMem/stargazers"><img src="https://img.shields.io/github/stars/Quark-Medical/RPMem?style=flat&amp;logo=github&amp;label=Stars&amp;color=gold" alt="GitHub stars"></a>
 </p>
 
-Official implementation of **RPMem**.
+Official implementation of **RPMem**, accepted at **ICLR 2027**.
 
 ## Overview
 
