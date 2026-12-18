@@ -1,11 +1,11 @@
 # RPMem project page
 
-**[Live website](https://quark-medical.github.io/rpmem/)** |
+**[Live website](https://quark-medical.github.io/RPMem/)** |
 [Paper](https://arxiv.org/abs/2609.23466) |
-[Code](https://github.com/Quark-Medical/rpmem)
+[Code](https://github.com/Quark-Medical/RPMem)
 
 Static project page for *RPMem: Learning Long-Term Recurrent Parametric Memory
-Across Sessions for LLM Agents*. This `gh-pages` branch contains the website;
+Across Sessions for LLM Agents* (ICLR 2027). This `gh-pages` branch contains the website;
 the method implementation is maintained on `main` in the same repository.
 
 ## Publishing
